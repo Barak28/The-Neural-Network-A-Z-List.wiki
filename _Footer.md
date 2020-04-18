@@ -2,15 +2,15 @@
 
 **BNN**- Binary NN: neural networks with binary weights and activations at run-time. [Original Paper](https://arxiv.org/pdf/1602.02830.pdf)
 
-CNN convolutional NN.
+**CNN **convolutional NN.
 
-DNN- Deep NN.
+**DNN**- Deep NN.
 
-ENN- Ensemble NN. Link
+**ENN**- Ensemble NN. [Original Paper](https://arxiv.org/pdf/1607.05427.pdf)
 
-FNN- Feedforward NN.
+**FNN**- Feedforward NN.
 
-GNN- Graph NN. Link.
+**GNN**- Graph NN. [Medium: A Gentle Introduction to Graph Neural Networks](https://towardsdatascience.com/a-gentle-introduction-to-graph-neural-network-basics-deepwalk-and-graphsage-db5d540d50b3).
 
 HNN- Hierarchical NN. Link.
 
