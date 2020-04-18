@@ -2,7 +2,7 @@
 
 **BNN**- Binary NN: neural networks with binary weights and activations at run-time. [Original Paper](https://arxiv.org/pdf/1602.02830.pdf)
 
-**CNN**convolutional NN.
+**CNN**- convolutional NN.
 
 **DNN**- Deep NN.
 
@@ -20,25 +20,28 @@
 
 **KNN**- k Nearest neighborhood (domain is already taken…)
 
-**LNN**-Large NN. [Presentation](http://ieee-hpec.org/2019/2019Program/program_htm_files/03-HPEC2019SingularityforMachine.pdf). 
+**LNN**- Large NN. [Presentation](http://ieee-hpec.org/2019/2019Program/program_htm_files/03-HPEC2019SingularityforMachine.pdf). 
 
-**MNN**-Mobile NN. Alibaba. [Original Paper](https://www.alibabacloud.com/blog/alibaba-open-source-and-lightweight-deep-learning-inference-engine---mobile-neural-network-mnn_595318).
+**MNN**- Mobile NN. Alibaba. [Original Paper](https://www.alibabacloud.com/blog/alibaba-open-source-and-lightweight-deep-learning-inference-engine---mobile-neural-network-mnn_595318).
 
-NNN- NARX NN. Link.
+**NNN**- NARX NN. [Original Paper](http://modul.repo.mercubuana-yogya.ac.id/modul/files/openjournal/JournalOfBusinessEthics/Narx.pdf).
 
-ONN-Optical NN. Link.
+**ONN**-Optical NN. [Original Paper](https://arxiv.org/pdf/1610.02365.pdf).
 
-PNN- Probabilistic NN. Link.
+**PNN**- Probabilistic NN. [Original Paper](https://wiki.eecs.yorku.ca/course_archive/2013-14/F/4403/_media/specht1990pnn.pdf).
 
-QNN- Quantum NN. Link.
+**QNN**- Quantum NN. [Original Paper](https://arxiv.org/pdf/1810.03787.pdf).
 
-RNN- Recurrent NN.
+**RNN**- Recurrent NN.
 
-SNN- Spiking NN. Link.
+**SNN**- Spiking NN. [Medium Post](https://towardsdatascience.com/spiking-neural-networks-the-next-generation-of-machine-learning-84e167f4eb2b).
 
-TNN-Temporal Convolutional NN. Link; Tree structured NN. Link; Time Delay NN. Link.
+**TNN**-
+Temporal Convolutional NN. Link
+Tree structured NN. Link
+Time Delay NN. Link.
 
-UNN- U-Net. Link.
+UNN- U-Net. L.
 
 VNN- Visible NN. Link.
 
