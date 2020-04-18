@@ -1,4 +1,5 @@
 ANN- Artificial NN.
+
 BNN- Binary NN: neural networks with binary weights and activations at run-time. Link.
 CNN convolutional NN.
 DNN- Deep NN.
