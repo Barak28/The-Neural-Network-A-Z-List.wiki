@@ -52,4 +52,4 @@ Time Delay NN. [Original Paper](http://isl.anthropomatik.kit.edu/pdf/Waibel1987a
 
 **YNN**- available 🤔
 
-ZNN-Zlateski NN. [Original Paper](https://arxiv.org/pdf/1508.04843.pdf).
+**ZNN**-Zlateski NN. [Original Paper](https://arxiv.org/pdf/1508.04843.pdf).
