@@ -1,6 +1,6 @@
-ANN- Artificial NN.
+**ANN**- Artificial NN.
 
-BNN- Binary NN: neural networks with binary weights and activations at run-time. Link.
+**BNN**- Binary NN: neural networks with binary weights and activations at run-time. [Original Paper](https://arxiv.org/pdf/1602.02830.pdf)
 
 CNN convolutional NN.
 
