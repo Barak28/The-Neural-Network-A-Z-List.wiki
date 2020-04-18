@@ -42,14 +42,14 @@ Temporal Convolutional NN. [Original Paper](https://ieeexplore.ieee.org/document
 Tree structured NN. [Original Paper](http://papers.nips.cc/paper/4773-convolutional-recursive-deep-learning-for-3d-object-classification.pdf)
 Time Delay NN. [Original Paper](http://isl.anthropomatik.kit.edu/pdf/Waibel1987a.pdf).
 
-UNN- U-Net. [Original Paper](https://arxiv.org/pdf/1505.04597.pdf)
+**UNN**- U-Net. [Original Paper](https://arxiv.org/pdf/1505.04597.pdf)
 
-VNN- Visible NN. [Original Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882547/).
+**VNN**- Visible NN. [Original Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882547/).
 
-WNN- Whitened NN. [Original Paper](https://dl.acm.org/doi/pdf/10.5555/3305890.3305912?download=true).
+**WNN**- Whitened NN. [Original Paper](https://dl.acm.org/doi/pdf/10.5555/3305890.3305912?download=true).
 
-XNN- Xplainable NN. [Presentation](https://www.darpa.mil/attachments/XAIProgramUpdate.pdf).
+**XNN**- Xplainable NN. [Presentation](https://www.darpa.mil/attachments/XAIProgramUpdate.pdf).
 
-YNN- available 🤔
+**YNN**- available 🤔
 
 ZNN-Zlateski NN. [Original Paper](https://arxiv.org/pdf/1508.04843.pdf).
