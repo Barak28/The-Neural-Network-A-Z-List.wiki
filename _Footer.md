@@ -37,18 +37,19 @@
 **SNN**- Spiking NN. [Medium Post](https://towardsdatascience.com/spiking-neural-networks-the-next-generation-of-machine-learning-84e167f4eb2b).
 
 **TNN**-
-Temporal Convolutional NN. Link
-Tree structured NN. Link
-Time Delay NN. Link.
+Temporal Convolutional NN. [Original Paper](https://ieeexplore.ieee.org/document/8683634).
 
-UNN- U-Net. L.
+Tree structured NN. [Original Paper](http://papers.nips.cc/paper/4773-convolutional-recursive-deep-learning-for-3d-object-classification.pdf)
+Time Delay NN. [Original Paper](http://isl.anthropomatik.kit.edu/pdf/Waibel1987a.pdf).
 
-VNN- Visible NN. Link.
+UNN- U-Net. [Original Paper](https://arxiv.org/pdf/1505.04597.pdf)
 
-WNN- Whitened NN. Link.
+VNN- Visible NN. [Original Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882547/).
 
-XNN- Xplainable NN. Link.
+WNN- Whitened NN. [Original Paper](https://dl.acm.org/doi/pdf/10.5555/3305890.3305912?download=true).
+
+XNN- Xplainable NN. [Presentation](https://www.darpa.mil/attachments/XAIProgramUpdate.pdf).
 
 YNN- available 🤔
 
-ZNN-Zlateski NN. Link.
+ZNN-Zlateski NN. [Original Paper](https://arxiv.org/pdf/1508.04843.pdf).
